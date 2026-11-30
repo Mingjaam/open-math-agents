@@ -1,7 +1,5 @@
 import Mathlib
 
-open Classical
-
 /-!
 # A034881: a(1) = 1; for n > 1, a(n) = smallest integer > a(n-1) such that
 a(n)*a(i)+1 is prime for all 1 <= i <= n-1.
@@ -20,6 +18,8 @@ for every n.
 -/
 
 namespace OMA.S_oeis_a034881
+
+open Classical
 
 noncomputable def a : ℕ → ℕ
   | 0 => 0
